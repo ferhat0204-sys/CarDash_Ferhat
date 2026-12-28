@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CarDash</string>
+    <string name="auto_radio_label">CarDash Radyo</string>
+    <string name="media_listener_label">CarDash Medya Kontrolü</string>
+</resources>

@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Dis cember -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50,6 A44,44 0 1,1 49.99,6 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.5" />
+    <!-- Ust V -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,19 L50,55 L71,19"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="miter"
+        android:strokeWidth="6.5" />
+    <!-- Alt W -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M15,34 L36,78 L50,51 L64,78 L85,34"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="miter"
+        android:strokeWidth="6.5" />
+    <!-- Orta ince ayirici cizgi (modern flat VW gorunumu) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,53 L57,53"
+        android:strokeColor="#FF0D1418"
+        android:strokeWidth="3.5" />
+</vector>
