@@ -8,7 +8,7 @@ Hız göstergesi, dijital saat, pusula/irtifa, canlı radyo ve medya kontrolün�
 
 | Gece — medya paneli | Pusula & irtifa | Gündüz — radyo |
 |---|---|---|
-| ![Gece görünüm](screenshots/ekran-1-gece.jpg) | ![Pusula](screenshots/ekran-2-pusula.jpg) | ![Gündüz](screenshots/ekran-3-gunduz.jpg) |
+| ![Gece görünüm](ekran-1-gece.jpg) | ![Pusula](ekran-2-pusula.jpg) | ![Gündüz](ekran-3-gunduz.jpg) |
 
 > Görüntüler, uygulamanın araç içi Android ekranında (Volkswagen Taigo) çalışan gerçek halini gösterir.
 
